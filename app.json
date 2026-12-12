@@ -2,7 +2,7 @@
   "expo": {
     "name": "My Jono",
     "slug": "jono",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -28,7 +28,7 @@
         ],
         "MinimumOSVersion": "18.1"
       },
-      "buildNumber": "2026112301"
+      "buildNumber": "2026121101"
     },
     "android": {
       "adaptiveIcon": {
