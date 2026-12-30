@@ -3,7 +3,6 @@ import * as Crypto from 'expo-crypto';
 import { startOfWeek } from 'date-fns';
 import { apple } from '@react-native-ai/apple';
 import { generateText } from 'ai';
-import { z } from 'zod';
 import { analyzeSentiment, extractKeyQuotes } from './transcription';
 import { safeParseJSON } from './jsonUtils';
 
